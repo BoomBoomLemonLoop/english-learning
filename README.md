@@ -2,6 +2,8 @@
 
 发布地址保持不变：https://boomboomlemonloop.github.io/english-learning/
 
+- **LaTeX Typing Practice（LaTeX 数学公式输入练习）**：[Open practice](https://boomboomlemonloop.github.io/english-learning/content/LaTex-Typesetting/Engineering_LaTeX_Lab.html) — Practice typing LaTeX mathematical expressions for scientific and engineering applications.
+
 轻量静态网站，无数据库、服务器或付费 API。五板块独立收录内容，没有每日更新要求。默认暗黑模式，可切换浅色；支持手机、全文搜索和日期排序。
 
 ## 日常上传：只需添加文件

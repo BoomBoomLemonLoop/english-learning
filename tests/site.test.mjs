@@ -57,6 +57,11 @@ test('the current uploaded collection builds with every content file preserved b
     if (path.basename(file) === 'learning.json') continue;
     assert.deepEqual(await readFile(path.join(output, path.relative(root, file))), await readFile(file));
   }
+  const homepage = await readFile(path.join(output, 'index.html'), 'utf8');
+  assert.match(homepage, /href="content\/LaTex-Typesetting\/Engineering_LaTeX_Lab\.html"/);
+  assert.match(homepage, /LaTeX Typing Practice/);
+  assert.match(homepage, /LaTeX 数学公式输入练习/);
+  assert.match(homepage, /Practice typing LaTeX mathematical expressions for scientific and engineering applications\./);
   for (const item of items) {
     assert.deepEqual(await readFile(path.join(output, decodeURIComponent(item.url))), await readFile(path.join(root, decodeURIComponent(item.url))));
   }
